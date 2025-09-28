@@ -1,0 +1,14 @@
+[package]
+name = "rust_kalosm_llama"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+kalosm_ocr = { git = "https://github.com/floneum/floneum.git", branch = "main", package = "kalosm-ocr" }
+tokio = { version = "1.47.1", features = ["full"] }
+futures-util = "0.3.31"
+image = "0.25.8"
+kalosm = { git = "https://github.com/floneum/floneum.git", branch = "main", package = "kalosm", features = ["cuda"]}
+
+[patch.crates-io]
+cudarc = { git = "https://github.com/coreylowman/cudarc", branch = "main"}
